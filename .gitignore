@@ -1,0 +1,34 @@
+# Only source files, documentation, and explicitly named summary figures belong here.
+*
+!*/
+!*.py
+!*.m
+!*.cmd
+!*.md
+!/.gitignore
+!/requirements.txt
+!/LICENSES/GPL-3.0.txt
+!/docs/figures/s-curves.png
+!/docs/figures/snr-averaging.png
+
+# Exclude raw acquisitions and generated outputs even if they contain scripts.
+/26/
+/60/
+/60km/
+/data/
+/outputs/
+/attachments/
+/final/cache/
+/final/logs/
+/final/results/
+/final/archive/
+**/models/
+**/__pycache__/
+**/.venv*/
+**/.ipynb_checkpoints/
+**/.vscode/
+**/.idea/
+**/.env*
+**/*.local.py
+**/secrets.py
+**/credentials.py

@@ -1,0 +1,210 @@
+{
+  "status": "complete",
+  "args": {
+    "platform": "local_0914",
+    "km": 26.0,
+    "seeds": [
+      10,
+      11
+    ],
+    "power": "both",
+    "ppm": null,
+    "phase_ui": null,
+    "guard_ui": 12,
+    "chin_symbols": 0,
+    "grid": 1000,
+    "plan": false,
+    "no_traces": false,
+    "off_grid": false,
+    "ideal_controls": false,
+    "cases": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.2
+      ],
+      [
+        0.0,
+        0.2
+      ],
+      [
+        -0.28,
+        0.0
+      ],
+      [
+        0.28,
+        0.0
+      ],
+      [
+        -0.28,
+        -0.1
+      ],
+      [
+        0.28,
+        0.1
+      ]
+    ],
+    "budgets": [
+      "native",
+      "matched"
+    ],
+    "layouts": [
+      [
+        "tdm",
+        "common"
+      ],
+      [
+        "chin",
+        "native"
+      ],
+      [
+        "chin",
+        "matched"
+      ]
+    ]
+  },
+  "source_sha256": {
+    "local_0914/definePara.py": "1e54467f35eeb4f0a428e70896b6f74149c81b8f07ad9b64c26270c42d2228d0",
+    "local_0914/optical.py": "bcea0d77f73ad8423f071efb95221b3409b5ae8505aeab701fc7d75f47bf3529",
+    "local_0914/fiber.py": "12a5a7787a29151606829fe56fb007f7156304aa738d1e70c846b2f7f11ff134",
+    "local_0914/txdsp.py": "ff1b28970e5683d0a208edaa29b8ec345fd8dff8ad335ea316333ad500d39bc2",
+    "local_0914/rxdsp.py": "4ff023aac555c90117ecab35c7048c4711190ca43febaeaff8adf685f5102e75",
+    "local_0914/exampleDSP_DPIQ_0914.py": "fc1d008efbe9ef4c8466729867e3ba0fe83ef78fbf29069abb0cf687d3371fb6",
+    "local_0914/qosst_alice/dsp_overlapFFT_XY.py": "1230cc0bb720f10c19524a00b78caab61d45fec15392f73e78960a6de75733ef",
+    "local_0914/qosst_bob/dsp/rxdsp_overlapFFT.py": "4605f426570405f5d6c54cc341976913146ead36dd9a176edc7542963ae4d7b8",
+    "local_0914/qosst_bob/dsp/pilots.py": "699b42e3787c47a9217a0b012666a139098a67dca1a6bf22438f0293bcbeffb8",
+    "local_0914/qosst_bob/parameters_estimation/base.py": "06620dfec074476e3f0d909988f618d18d257a2a744787f5dc3d0e836e71fa48",
+    "local_0914/qosst_core/comm/filters_FFT.py": "ea0c1b6f64116ce59c1210a7de263ba298e4429dad74b3b2c42fc1dfc84dc748",
+    "local_0914/qosst_core/comm/zc.py": "0172ace0675bee9f5d42d3e78d9faea61ce535ae43b11707cf4582eaa632bf52",
+    "project/final/scripts/run_separate_timing_batch_phase_gain4.py": "4a37a50bed5c12efd37aaae889b912ba9f64a1b05bed0e9771e28f24415613e9",
+    "project/final/scripts/gardner_same_loop_fft_spline.py": "54a0fec4c2b73b3df6e0c7e1fab493446407346824e94cdebec0794e798ab1fc",
+    "project/final/scripts/godard_streaming_fft_spline.py": "4cc8c0d5f292a1b79ebbe627a372fc55dc7295a87bccef6b945d3b712b719bd6",
+    "project/final/scripts/streaming_spline_resampler.py": "afe98725676262dbab6d0cee7e9cc42033a033daceeb48dcba0050889f417f15",
+    "project/qosst_bob/dsp/gardner.py": "3a8382203ac7ff41f3f07f2c01e79075178dd280707c0b368ddaafe7f6c22480",
+    "project/qosst_skr/gaussian_trusted_heterodyne_asymptotic.py": "be9aa2fc463fe34b696df721b8a100e2768041f7631296a63c43de448c4fd59c",
+    "project/qosst_skr/utils.py": "97d954664fd87e0905866ee927773524fc444b67a34302692424ab3aebea01f1",
+    "experiment/run.py": "7d2a92ce62e5d9f85700080ec53bad91536bac8759276a3887eb4b9305613591",
+    "experiment/link.py": "646fd48fc82e348d998f42f19e37dcd47a25f0ef7f1199af639970533fe86d67",
+    "experiment/recovery.py": "56b0427dc9a23fbed253436e99fdd398fefd801a2c51c6fd8211ac55847d3a3c",
+    "experiment/report.py": "1f51c577961b0eed8adee4de8569cf14176c7b7f5dac58a11d745ba9a2dd79f6",
+    "experiment/payload.py": "10bdc7eec31467a448eefec0c2a33682185d9e743fd33f12c9430829a544ec08",
+    "experiment/run.cmd": "b8ee0e89a2d80b5caf9c65997a90b7bfb00ce61e4b6478fd3ec5fb40cba524b9",
+    "experiment/run_all.cmd": "6342ca63ca282c7d30474218167c3eb60394a000ffabfb675adfb1b4c867720f"
+  },
+  "versions": {
+    "python": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+    "numpy": "2.1.2",
+    "scipy": "1.14.1"
+  },
+  "methods": [
+    "Chin_FDM",
+    "Mixed_Gardner",
+    "Mixed_Godard",
+    "Gaussian_Gardner",
+    "Gaussian_Godard"
+  ],
+  "paired_cases": 14,
+  "planned": 84,
+  "controls_planned": 0,
+  "nominal_baud": 500000000,
+  "fs_nominal": 5000000000,
+  "sps": 10,
+  "rolloff": 0.5,
+  "tdm_train": 10,
+  "gaussian": 100,
+  "groups": 32768,
+  "extra_terminal_train": 10,
+  "preamble_samples": 699450,
+  "zc": {
+    "length": 3989,
+    "root": 5,
+    "repeat": 50,
+    "hz": 1700000000
+  },
+  "nominal_layouts": {
+    "tdm_common": {
+      "tdm_db": 20.0,
+      "tdm_avg_over_g": 9.090909090909092,
+      "fdm_avg_over_g": 0.0,
+      "pilot_powers": [
+        40.0
+      ],
+      "total_over_g": 60.0,
+      "launch_dbm": -51.139268494300765
+    },
+    "chin_native": {
+      "tdm_db": 20.0,
+      "tdm_avg_over_g": 9.090909090909092,
+      "fdm_avg_over_g": 5.011872336272722,
+      "pilot_powers": [
+        40.0,
+        40.0
+      ],
+      "total_over_g": 115.01187233627272,
+      "launch_dbm": -48.31335426207958
+    },
+    "chin_matched": {
+      "tdm_db": 20.0,
+      "tdm_avg_over_g": 9.090909090909092,
+      "fdm_avg_over_g": 5.011872336272722,
+      "pilot_powers": [
+        20.0,
+        15.990502130981822
+      ],
+      "total_over_g": 60.0,
+      "launch_dbm": -51.139268494300765
+    }
+  },
+  "nominal_photons": 2.0,
+  "attenuation_db_per_km": 0.2,
+  "frequency_profile": "project/final/scripts/run_separate_timing_batch_phase_gain4.py",
+  "mode2_gain": 5.0,
+  "mode1_gain": {
+    "godard": 1.0,
+    "gardner": 4.5
+  },
+  "scan_phase_kp": {
+    "gardner": 4,
+    "godard": 1
+  },
+  "replay_phase_kp": 1,
+  "scan_fft": 1280,
+  "scan_hop": 640,
+  "nominal_scan_blocks": 56320,
+  "joint_fft": 2560,
+  "joint_hop": 1280,
+  "symbol_ifft": 256,
+  "rx_delay_ui": 64,
+  "nominal_rx_blocks": 28160,
+  "srrc": {
+    "mapping": "even from nonnegative 0914 SRRC bins",
+    "active_bins": 383,
+    "max_fold_error": 2.220446049250313e-16
+  },
+  "guard_ui": 12,
+  "taper_ui": 4,
+  "active_gate_samples": 759,
+  "receiver": "Known coarse start. X timing applied to both ports. Fixed SOP. TDM phase correction per port.",
+  "noise": "ENU and SENU on both ports, same ADC clock, signal-estimated rate only, no self-lock",
+  "noise_samples": 5000000,
+  "noise_skip": 4000,
+  "measured_groups": [
+    16384,
+    32764
+  ],
+  "group_range": "zero-based, exclusive stop",
+  "lock_rule": "Warn if last-fifth phase lock fraction < .95 in either pass, or no tail updates.",
+  "estimates": "0914 DefaultEstimator per polarization, eta=.72 beta=.96. SKR per Gaussian symbol.",
+  "chin": "Pilot phase-difference slope and auxiliary-band power search, platform adaptation",
+  "completed": 84,
+  "failed": 0,
+  "lock_warnings": 12,
+  "controls_completed": 0,
+  "controls_failed": 0,
+  "source_files_unchanged": true,
+  "run_id": "20261224_092347_056684_both",
+  "publication_note": "Hashes describe the files at simulation time. Local path prefixes were replaced by local_0914, experiment and project. The public launcher takes --platform and the original gain settings are in timing_profile.py."
+}
